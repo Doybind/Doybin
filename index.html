@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Boxicons for clean icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class='bx bx-wallet'></i>
+                <span>PayStream</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class='bx bx-grid-alt'></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class='bx bx-group'></i>
+                    <span>Employees</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class='bx bx-receipt'></i>
+                    <span>Transactions</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class='bx bx-pie-chart-alt-2'></i>
+                    <span>Reports</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class='bx bx-cog'></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" class="nav-item">
+                    <i class='bx bx-log-out'></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <h1>Dashboard</h1>
+                    <p class="date-text">October 24, 2023</p>
+                </div>
+                <div class="header-right">
+                    <div class="search-bar">
+                        <i class='bx bx-search'></i>
+                        <input type="text" placeholder="Search...">
+                    </div>
+                    <div class="notifications">
+                        <i class='bx bx-bell'></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="User Avatar" class="avatar">
+                        <div class="user-info">
+                            <span class="user-name">Jane Doe</span>
+                            <span class="user-role">HR Manager</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="content-wrapper">
+                <!-- Widgets -->
+                <section class="widgets-grid">
+                    <div class="widget">
+                        <div class="widget-icon primary">
+                            <i class='bx bx-dollar-circle'></i>
+                        </div>
+                        <div class="widget-details">
+                            <h3>Total Payroll</h3>
+                            <p class="widget-value">$124,500.00</p>
+                            <p class="widget-subtext positive"><i class='bx bx-up-arrow-alt'></i> 2.4% from last month</p>
+                        </div>
+                    </div>
+                    <div class="widget">
+                        <div class="widget-icon secondary">
+                            <i class='bx bx-calendar'></i>
+                        </div>
+                        <div class="widget-details">
+                            <h3>Next Payday</h3>
+                            <p class="widget-value">Oct 31, 2023</p>
+                            <p class="widget-subtext">7 days remaining</p>
+                        </div>
+                    </div>
+                    <div class="widget">
+                        <div class="widget-icon tertiary">
+                            <i class='bx bx-user'></i>
+                        </div>
+                        <div class="widget-details">
+                            <h3>Total Employees</h3>
+                            <p class="widget-value">142</p>
+                            <p class="widget-subtext positive"><i class='bx bx-up-arrow-alt'></i> +3 new hires</p>
+                        </div>
+                    </div>
+                    <div class="widget">
+                        <div class="widget-icon quaternary">
+                            <i class='bx bx-check-shield'></i>
+                        </div>
+                        <div class="widget-details">
+                            <h3>Taxes Paid</h3>
+                            <p class="widget-value">$32,150.00</p>
+                            <p class="widget-subtext neutral"><i class='bx bx-minus'></i> Same as last month</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Transactions Table -->
+                <section class="recent-transactions">
+                    <div class="section-header">
+                        <h2>Recent Transactions</h2>
+                        <button class="btn btn-primary">View All</button>
+                    </div>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Transaction ID</th>
+                                    <th>Date</th>
+                                    <th>Description</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#TRX-0921</td>
+                                    <td>Oct 15, 2023</td>
+                                    <td>Mid-Month Payroll</td>
+                                    <td class="amount">$62,250.00</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#TRX-0920</td>
+                                    <td>Oct 14, 2023</td>
+                                    <td>Contractor Payments</td>
+                                    <td class="amount">$8,400.00</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#TRX-0919</td>
+                                    <td>Oct 10, 2023</td>
+                                    <td>Health Insurance Premium</td>
+                                    <td class="amount">$12,300.00</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#TRX-0918</td>
+                                    <td>Oct 05, 2023</td>
+                                    <td>Q3 Bonus Payout</td>
+                                    <td class="amount">$45,000.00</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td>#TRX-0917</td>
+                                    <td>Sep 30, 2023</td>
+                                    <td>End-Month Payroll</td>
+                                    <td class="amount">$61,800.00</td>
+                                    <td><span class="status completed">Completed</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
